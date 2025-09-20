@@ -97,8 +97,6 @@ const Weather = () => {
   };
 
   const location = `${data.location.name}, ${data.location.country}`;
-  const currentTime = data.location.localTime?.split(" ")[1];
-  const currentHour = currentTime ? currentTime.split(":")[0] : "12";
 
   const hourlyData = getNextFourHours().map((hour) => ({
     time: hour.time.split(" ")[1],
